@@ -1,8 +1,9 @@
-### This project is 3-tier application:
-## Presentation tier: 
-* This tier, which is built with React.js, is deployed to a computing device through a web browser. The presentation tier communicates with the other tiers through application program interface (API) calls.
-
-
-![image](https://user-images.githubusercontent.com/81757200/212463928-d6d92a7a-cffb-47e7-bab3-cb4057defa19.png)
+## This project is the 3-tier application:
+### Presentation tier: 
+* This tier occupies the top level of the application. It is built with React.js, sends content to browsers in the web development frameworks, and displays information in the form of a graphical user interface (GUI), which allows users to can access it directly. It communicates with other layers by putting out the results to the browser and other tiers through API calls. 
+### Application Tier
+* This tier processes the business logic for the application, it builds a bridge between the presentation layer and the data layer to make communication faster between the presentation and data layer. The application tier is coded in .NET
+### Data Tier
+This data tier consists of databases (MongoDB, SQL Server on EC2) and a program for managing read and write access to a database.  
 
 ![image](https://user-images.githubusercontent.com/81757200/212463845-57f253bc-b153-4928-b09d-8356872e306b.png)
