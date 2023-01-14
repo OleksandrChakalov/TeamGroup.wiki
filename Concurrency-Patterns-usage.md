@@ -1,4 +1,5 @@
-We use `Thread Local Storage pattern` to store the details of who is authenticated.
+### Thread Local Storage pattern
+We use this pattern to store the details of who is authenticated.
 To indicate a user is authenticated is to set the SecurityContextHolder directly which
 uses a ThreadLocal to store these details. In order to get the current username, we
 first get a SecurityContext, which is obtained from SecurityHolder. This
