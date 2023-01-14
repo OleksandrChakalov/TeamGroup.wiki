@@ -30,11 +30,11 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 
 ## Diagram: Diagram 1
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/main/Docs/Image1.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image1.jpg)
 
 ## Interaction: API Request
 
-![API Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image3.png)
+![API Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image3.jpg)
 
 
 **1.  An adversary may perform action(s) on behalf of another user due to lack of controls against cross domain requests**
@@ -84,7 +84,7 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 
 ##Interaction: API Response
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image2.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image1.jpg)
 
 **5. An adversary may perform action(s) on behalf of another user due to lack of controls against cross domain requests**
 
@@ -132,7 +132,7 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 
 ##Interaction: DB Request
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image5.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image5.jpg)
 
 **9. An adversary may abuse weak SQL Database configuration**
 
@@ -225,7 +225,7 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 ##Interaction: DB Response
 
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image6.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image6.jpg)
 
 **17. An adversary may perform action(s) on behalf of another user due to lack of controls against cross domain requests**
 
@@ -284,7 +284,7 @@ Ensure that only trusted origins are allowed if CORS is being used.
 ##Interaction: MongoDB Request
 
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image4.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image4.jpg)
 
 **21. An adversary may leverage the lack of monitoring systems and trigger anomalous traffic to database**
 
@@ -376,7 +376,7 @@ Ensure that only trusted origins are allowed if CORS is being used.
 
 ##Interaction: MongoDB Response
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image7.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image7.jpg)
 
 **29. An adversary may perform action(s) on behalf of another user due to lack of controls against cross domain requests**
 
