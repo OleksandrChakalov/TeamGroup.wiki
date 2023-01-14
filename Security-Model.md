@@ -84,7 +84,7 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 
 ##Interaction: API Response
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image1.jpg)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/Image3.jpg)
 
 **5. An adversary may perform action(s) on behalf of another user due to lack of controls against cross domain requests**
 
