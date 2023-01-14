@@ -6,5 +6,5 @@
 ### Data Tier
 * This tier consists of such databases as SQL database for user management and NoSQL for user trips, and a program for managing read and write access to a database.  
 
-![image](https://user-images.githubusercontent.com/81757200/212465676-0e3115c9-ed27-4729-8caf-21a44a0a922d.png)
+![image](https://github.com/OleksandrChakalov/TeamGroup/blob/main/Docs/architecture.png)
 
