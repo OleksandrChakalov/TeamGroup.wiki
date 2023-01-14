@@ -1,8 +1,4 @@
-### RMA Workbook 
-<html>
-<body>
-
-
+### Resiliency Model 
 <html>
 <body>
 <!--StartFragment-->
@@ -20,7 +16,7 @@ ID | Component / Dependency Interaction | Interaction Description
 <html>
 <body>
 
-### RMA Workbook
+### Resiliency Model (discover)
 <!--StartFragment-->
 
 ID | Component / Dependency Interaction | Failure Short Name | Failure Description | Response
@@ -32,6 +28,26 @@ ID | Component / Dependency Interaction | Failure Short Name | Failure Descripti
 5 | Frontend App -> API | Invalid data | Incorrect response from the service, invalid or empty data | Return error to the client
 6 | API -> MongoDB | DB connection errors | DB connection error | Return error to the client
 7 | API -> SQL database | Bad credentials | Invalid credentials | Return 500 error to the client
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+### Resiliency Model (rate)
+<html>
+<body>
+<!--StartFragment-->
+
+№ | Effects | Portion affected | Detection | Resolution | Likelihood | Rate
+-- | -- | -- | -- | -- | -- | --
+1 | No noticeable effect | Less than 2% | Less than 5 minutes | Between 5 min and 45 min | Less than once a year | 4
+2 | Major impairment of core functionality or data loss | More than 50% | Between 5 min and 15 min | Between 5 min and 45 min | More than once a year | 96
+3 | Major impairment of core functionality or data loss | More than 50% | Between 5 min and 15 min | Between 5 min and 45 min | More than once a year | 96
+4 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a month | 4
+5 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a month | 4
+6 | Major impairment | More than 50% | Less than 5 minutes | Between 5 min and 45 min | More than once a year | 96
+7 | No noticeable effect | Less than 2% | Less than 5 minutes | Less than 5 minutes | More than once a year | 20
 
 <!--EndFragment-->
 </body>
