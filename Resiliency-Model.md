@@ -1,3 +1,6 @@
+### Component Interaction Diagram
+![image](https://user-images.githubusercontent.com/81757200/212470175-7abbef58-4124-4501-9bc2-160d6ff24cd4.png)
+
 ### Resiliency Model 
 <html>
 <body>
