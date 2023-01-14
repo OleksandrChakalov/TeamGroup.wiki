@@ -8,4 +8,3 @@
 
 ![image](https://user-images.githubusercontent.com/81757200/212465676-0e3115c9-ed27-4729-8caf-21a44a0a922d.png)
 
-The web application is developed in the Java programming language, which is object-oriented. That's why we follow the SOLID principles.
