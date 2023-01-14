@@ -30,7 +30,7 @@ Threat model can be found [here](https://github.com/OleksandrChakalov/TeamGroup/
 
 ## Diagram: Diagram 1
 
-![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/tree/main/Docs/Image1.png)
+![Threat Diagram](https://github.com/OleksandrChakalov/TeamGroup/main/Docs/Image1.png)
 
 ## Interaction: API Request
 
