@@ -6,7 +6,14 @@ Build and test pipeline executes automatically upon the creation of a new pull r
 ![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/7edd510f-4bc7-445b-9ffd-a5058d3ecd32)
 ![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/04876285-44d8-4475-951f-4a3743f9469c)
 
-In pipeline, we have jobs for building backend and frontend, running tests, Lintner, and generating reports
+In pipeline, we have jobs for building backend and frontend, running tests, Lintner, and generating reports. 
+If any of this job's fails, the build will be failed
+
+![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/288a4737-62c5-429d-9bd3-6105ce4e8195)
+
+Also if test coverage target is not reached pipeline should fails
+![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/02fb7916-8295-41f7-a843-8faa1127e9a8)
+
 
 ### Test reports 
 Test reports is available on codecov by link https://app.codecov.io/github/OleksandrChakalov/TeamGroup
