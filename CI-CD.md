@@ -15,6 +15,7 @@ If any of these job's fails, the build will be failed
 Also if test coverage target is not reached pipeline should fail
 ![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/02fb7916-8295-41f7-a843-8faa1127e9a8)
 
+### Build status
 Build status is always visible in README.md
 
 ![image](https://github.com/OleksandrChakalov/TeamGroup/assets/81757200/4b2db5b8-9e1b-45fc-b0d0-6dae24088210)
